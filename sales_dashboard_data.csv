@@ -1,0 +1,37 @@
+Month,Category,Product,Sales
+Jan,Electronics,Laptop,75000
+Jan,Electronics,Phone,55000
+Jan,Fashion,Shoes,18000
+Feb,Electronics,Tablet,35000
+Feb,Fashion,Jacket,22000
+Feb,Home,Microwave,28000
+Mar,Electronics,Camera,28000
+Mar,Furniture,Sofa,65000
+Mar,Home,Air Fryer,22000
+Apr,Electronics,Monitor,25000
+Apr,Fashion,Dress,19000
+Apr,Furniture,Bed,55000
+May,Electronics,Smart Watch,22000
+May,Accessories,Watch,15000
+May,Home,Rice Cooker,9000
+Jun,Electronics,Speaker,15000
+Jun,Furniture,Dining Table,42000
+Jun,Education,Backpack,8500
+Jul,Electronics,Laptop,80000
+Jul,Fashion,Handbag,16000
+Jul,Home,Vacuum Cleaner,18000
+Aug,Electronics,Phone,60000
+Aug,Furniture,Office Chair,25000
+Aug,Education,Calculator,4500
+Sep,Electronics,Camera,30000
+Sep,Fashion,Jeans,14000
+Sep,Home,Mixer Grinder,12000
+Oct,Electronics,Tablet,40000
+Oct,Accessories,Perfume,11000
+Oct,Furniture,Sofa,70000
+Nov,Electronics,Laptop,85000
+Nov,Fashion,Jacket,24000
+Nov,Home,Microwave,30000
+Dec,Electronics,Phone,65000
+Dec,Furniture,Bed,60000
+Dec,Accessories,Wallet,6000
